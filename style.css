@@ -1,0 +1,142 @@
+/* ==========================
+   General body styles
+========================== */
+body {
+  font-size: 18px;
+  line-height: 1.6;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background-color: #9ECAD6;
+  margin: 0;
+  padding: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Header */
+#main-header {
+  text-align: center;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Navigation */
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #0077cc;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff0000;
+}
+
+/* Albums */
+.album-cell {
+  text-align: center;
+}
+
+.album-cell > img {
+  width: 100px;
+}
+
+td img {
+  display: block;
+  margin: 0 auto 5px;
+  width: 100px;
+  height: auto;
+}
+
+/* Images */
+img {
+  width: 300px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Tables */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+th, td {
+  border: 2px solid #333;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #555;
+  color: white;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Buttons */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #51fcda;
+  color: black;
+  cursor: pointer;
+  margin: 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* ==========================
+   DARK MODE
+========================== */
+.dark {
+  background-color: #154841;
+  color: #eee;
+}
+
+/* Header and footer in dark mode */
+.dark header,
+.dark footer {
+  background-color: #0d2d24;
+  color: #eee;
+}
+
+/* Navigation links in dark mode */
+.dark nav a {
+  color: #a0f0e0;
+}
+
+.dark nav a:hover {
+  color: #ffcc00;
+}
+
+/* Tables in dark mode */
+.dark table {
+  background-color: #2a4d43;
+  border-color: #eee;
+}
+
+.dark th {
+  background-color: #1c3b34;
+  color: #fff;
+}
+
+.dark td {
+  border-color: #eee;
+  color: #eee;
+}
+
+/* Buttons in dark mode */
+.dark button {
+  background-color: #07695c;
+  color: #fff;
+}
